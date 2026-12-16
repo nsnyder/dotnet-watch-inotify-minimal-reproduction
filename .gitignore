@@ -1,0 +1,9 @@
+# build output
+**/bin/
+**/obj/
+
+# run output
+*.log
+*.out
+results/
+archive/
